@@ -1,0 +1,7 @@
+Model,Accuracy
+Extra Trees,0.7664
+Random Forest,0.6503
+SVM,0.5335
+KNN,0.4596
+Logistic Regression,0.4285
+Decision Tree,0.4202
